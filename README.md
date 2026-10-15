@@ -7,6 +7,7 @@
 **The LLM is not the mind. It is the projector.**
 **The psyche lives outside — in the harness.**
 
+[![CI](https://github.com/kostyk348/sint-jcr/actions/workflows/ci.yml/badge.svg)](https://github.com/kostyk348/sint-jcr/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-compatible-blue)](https://modelcontextprotocol.io)
 [![Ecosystem](https://img.shields.io/badge/ecosystem-24_MCP_servers-blueviolet)](#-the-ecosystem)
@@ -270,11 +271,11 @@ sint-jcr/
 │   │                              shadow · bridge · eval · daemon
 │   ├── jcr_mcp/                   FastMCP facade (advisory port, not executive)
 │   ├── scripts/jcr-daemon.sh      start|stop|restart|status
-│   └── tests/                     95 tests — green
+│   └── tests/                     117 tests — green
 ├── harness/                       in-loop executive (opencode TS plugin)
 │   ├── index.ts                   hooks: system/messages/params/permission
 │   ├── directives.ts              pure, unit-tested logic
-│   └── directives.test.ts         8 tests — green
+│   └── directives.test.ts         13 tests — green
 ├── LICENSE
 └── .gitignore
 ```
