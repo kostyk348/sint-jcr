@@ -13,6 +13,9 @@
 [![Ecosystem](https://img.shields.io/badge/ecosystem-24_MCP_servers-blueviolet)](#-the-ecosystem)
 [![Status](https://img.shields.io/badge/harness-H0--H8_running-brightgreen)](#-roadmap)
 [![Theory](https://img.shields.io/badge/game_theory-7_formalisms-success)](#-game-theory-of-the-psyche)
+[![Release](https://img.shields.io/github/v/release/kostyk348/sint-jcr?sort=semver&color=blue)](https://github.com/kostyk348/sint-jcr/releases)
+[![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/kostyk348/sint-jcr/blob/main/LICENSE)
+[![Last commit](https://img.shields.io/github/last-commit/kostyk348/sint-jcr?branch=main)](https://github.com/kostyk348/sint-jcr/commits/main)
 
 </div>
 
