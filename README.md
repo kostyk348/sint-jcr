@@ -220,22 +220,22 @@ and [docs/08-ecosystem.md](docs/08-ecosystem.md).
 | `sint-prospective` | Intention stack | MEMORY | [link](https://github.com/kostyk348/sint-prospective-mcp) |
 | `sint-dream` | Individuation / offline consolidation | FEEDBACK | [link](https://github.com/kostyk348/sint-dream-mcp) |
 | `sint-historian` | Cross-session work analyst | FEEDBACK | [link](https://github.com/kostyk348/sint-historian-mcp) |
-| `sint-self` | Persona / operative character | IDENTITY | [link](https://github.com/kostyk348/sint-self-mcp) |
+| `sint-self` | Persona / operative character | IDENTITY | private |
 | `sint-dso-router` | Deterministic classification | COGNITION | [link](https://github.com/kostyk348/sint-dso-router) |
 | `sint-dso-validator` | Register/schema validation | METACOG | [link](https://github.com/kostyk348/sint-dso-validator) |
 | `sint-dso-matcher` | Fingerprint / similarity / vote | COGNITION | [link](https://github.com/kostyk348/sint-dso-matcher) |
 | `sint-dso-swarm` | DAG orchestration, escalation | COGNITION | [link](https://github.com/kostyk348/sint-dso-swarm) |
 | `sint-llm-swarm` | 8 SINT roles, debate, synthesis | COGNITION | [link](https://github.com/kostyk348/sint-llm-swarm) |
-| `sint-algo` | Algorithm/paper/patent knowledge | PERCEPTION | [link](https://github.com/kostyk348/sint-algo-mcp) |
-| `sint-spec` | RFC / format knowledge | PERCEPTION | [link](https://github.com/kostyk348/sint-spec-mcp) |
-| `sint-re-graph` | Binary → semantic graph (RE) | PERCEPTION | [link](https://github.com/kostyk348/sint-re-graph-mcp) |
+| `sint-algo` | Algorithm/paper/patent knowledge | PERCEPTION | private |
+| `sint-spec` | RFC / format knowledge | PERCEPTION | private |
+| `sint-re-graph` | Binary → semantic graph (RE) | PERCEPTION | private |
 | `sint-crypto` | Cipher KB + detection | PERCEPTION | [link](https://github.com/kostyk348/sint-crypto-mcp) |
 | `sint-embed` | MCU / RTOS knowledge | PERCEPTION | [link](https://github.com/kostyk348/sint-embed-mcp) |
-| `sint-devflow` | Pipelines, TDD, review | ACTION | [link](https://github.com/kostyk348/sint-devflow-mcp) |
+| `sint-devflow` | Pipelines, TDD, review | ACTION | private |
 | `sint-marketplace` | Cross-instance distribution | ACTION | [link](https://github.com/kostyk348/sint-marketplace-mcp) |
 | `sint-kicad` | PCB design | ACTION | local only |
 | `g-tools` | Zero-copy RE recon (mmap+SIMD) | PERCEPTION | [link](https://github.com/kostyk348/g-tools) |
-| `ada-spark` | Formal verification | ACTION | [link](https://github.com/kostyk348/ada-spark-mcp-server) |
+| `ada-spark` | Formal verification | ACTION | private |
 
 </details>
 
