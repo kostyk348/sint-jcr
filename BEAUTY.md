@@ -53,7 +53,7 @@ topics: []
 
 ```bash
 gh repo edit kostyk348/sint-jcr \
-  --description "Jungian Cognitive Runtime (JCR): a long-lived agent harness — hash-chained event bus, libido memory field, character ledger, artifact Shadow with costly signaling, Nash arbiter. Design spec + 24-server MCP catalog. MITPA-1.1." \
+  --description "Jungian Cognitive Runtime (JCR): a long-lived agent harness — hash-chained event bus, libido memory field, character ledger, artifact Shadow with costly signaling, Nash arbiter. Design spec + 24-server MCP catalog. MITPA-1.2." \
   --add-topic agent-architecture \
   --add-topic cognitive-architecture \
   --add-topic mcp \

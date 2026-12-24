@@ -8,13 +8,13 @@
 **The psyche lives outside — in the harness.**
 
 [![CI](https://github.com/kostyk348/sint-jcr/actions/workflows/ci.yml/badge.svg)](https://github.com/kostyk348/sint-jcr/actions/workflows/ci.yml)
-[![License: MITPA-1.1](https://img.shields.io/badge/license-MITPA--1.1-red.svg)](LICENSE)
+[![License: MITPA-1.2](https://img.shields.io/badge/license-MITPA--1.2-red.svg)](LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-compatible-blue)](https://modelcontextprotocol.io)
 [![Ecosystem](https://img.shields.io/badge/ecosystem-24_MCP_servers-blueviolet)](#-the-ecosystem)
 [![Status](https://img.shields.io/badge/harness-H0--H8_running-brightgreen)](#-roadmap)
 [![Theory](https://img.shields.io/badge/game_theory-7_formalisms-success)](#-game-theory-of-the-psyche)
 [![Release](https://img.shields.io/github/v/release/kostyk348/sint-jcr?sort=semver&color=blue)](https://github.com/kostyk348/sint-jcr/releases)
-[![License: MITPA-1.1](https://img.shields.io/badge/license-MITPA--1.1-red.svg)](https://github.com/kostyk348/sint-jcr/blob/main/LICENSE)
+[![License: MITPA-1.2](https://img.shields.io/badge/license-MITPA--1.2-red.svg)](https://github.com/kostyk348/sint-jcr/blob/main/LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/kostyk348/sint-jcr?branch=main)](https://github.com/kostyk348/sint-jcr/commits/main)
 
 </div>
@@ -426,7 +426,7 @@ Full analysis: [docs/10-risks.md](docs/10-risks.md).
 
 ## License
 
-MITPA-1.1 — see [LICENSE](LICENSE). The architecture is free; owner models and personal data are not.
+MITPA-1.2 — see [LICENSE](LICENSE). The architecture is free; owner models and personal data are not.
 
 ---
 
