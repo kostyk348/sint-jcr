@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "SINT-JCR core: event bus + libido ledger (Phase 0). Zero-dependency runtime substrate."
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "MIT" }
+license = { text = "MITPA-1.1 (LicenseRef-MITPA-1.1)" }
 authors = [{ name = "Konstantin (kostyk348)" }]
 keywords = ["agent", "harness", "memory", "cognitive-runtime", "sint"]
 dependencies = []

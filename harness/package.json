@@ -4,7 +4,7 @@
   "description": "SINT-JCR opencode plugin — the in-loop executive hand (context assembly, parameter control, veto).",
   "type": "module",
   "main": "index.ts",
-  "license": "MIT",
+  "license": "SEE LICENSE IN ../LICENSE",
   "keywords": ["opencode", "plugin", "harness", "agent", "sint", "jcr"],
   "peerDependencies": {
     "@opencode-ai/plugin": "*"
